@@ -8,4 +8,4 @@ Academic project evidence index: supplied CoppeliaSim UR5 scene and videos named
 entrega.zip supplied by Wenyu Dong. Scene and videos excluded pending publication permission; this repository is documentation only.
 This is a new AI-assisted portfolio exercise, not a recovered historical submission. Review and understand the implementation before presenting it as your work.
 
-Publication note: Academic portfolio material; preserve original attribution and course provenance. Confirm redistribution permission and review personal data before public release.
+Publication note: Academic portfolio material; preserve original attribution and course provenance. 
