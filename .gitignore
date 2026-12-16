@@ -1,4 +1,8 @@
-build/
-*.o
-*.exe
 __pycache__/
+.ipynb_checkpoints/
+.venv/
+*.mp4
+*.avi
+*.dll
+*.pt
+.env

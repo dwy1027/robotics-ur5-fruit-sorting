@@ -1,11 +1,28 @@
-# robotics-ur5-fruit-sorting
+# UR5 Fruit Sorting | Robotics and AI
 
-Portfolio maintainer: Wenyu Dong
+Academic simulation project exploring fruit sorting with a UR5 robot in CoppeliaSim. The supplied submission contains a simulation scene and separate recordings named for voice identification, YOLO identification and sorting by type. The recordings will be added by the portfolio owner.
 
-Academic project evidence index: supplied CoppeliaSim UR5 scene and videos named orange, voice identify, YOLO identify and sorting by type. Actual functionality and individual contribution remain to be verified.
+## System concept
 
-## Provenance
-entrega.zip supplied by Wenyu Dong. Scene and videos excluded pending publication permission; this repository is documentation only.
-This is a new AI-assisted portfolio exercise, not a recovered historical submission. Review and understand the implementation before presenting it as your work.
+```mermaid
+flowchart LR
+ A[Voice command] --> C[Target selection]
+ B[Camera / YOLO] --> C
+ C --> D[Robot control]
+ D --> E[Pick and place]
+ E --> F[Sorting destination]
+```
 
-Publication note: Academic portfolio material; preserve original attribution and course provenance. 
+This diagram describes the intended workflow, not a verified software architecture.
+
+## Run
+
+Open the scene in a compatible CoppeliaSim version. Inspect embedded scripts and configure any external Python, speech or vision dependencies before starting simulation. Standalone controller source was not present in the supplied submission; a fully reproducible external pipeline is not established.
+
+## Demonstrations
+
+See [demo index](demos/README.md).
+
+## Credits and status
+
+UAB Robotics, Language and Planning academic project; course and third-party assets retain their original ownership. Simulation has not been rerun during this packaging pass.
