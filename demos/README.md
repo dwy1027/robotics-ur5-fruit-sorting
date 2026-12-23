@@ -1,9 +1,5 @@
 # Demonstrations
 
-- Orange selection: video to be added.
-- Pick and place: video to be added.
-- Sorting by type: video to be added.
-- Voice identification: video to be added.
-- YOLO identification: video to be added.
+This repository does not include demonstration videos. No recordings are stored in the tree or in GitHub Releases.
 
-Upload recordings to GitHub Releases or a video hosting service and replace the corresponding text with its URL.
+The scene can be opened in CoppeliaSim as described in the root README. A recorded demo of pick-and-place or sorting is unfinished until a video is added.
