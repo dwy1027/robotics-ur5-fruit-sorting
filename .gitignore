@@ -1,8 +1,23 @@
+# Python bytecode and local environments
 __pycache__/
-.ipynb_checkpoints/
+*.py[cod]
 .venv/
+venv/
+.env
+
+# Editor and OS files
+*~
+*.swp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# CoppeliaSim backups
+*.ttt.bak
+*.bak
+
+# Local recordings (not stored in this repository)
 *.mp4
 *.avi
-*.dll
-*.pt
-.env
+*.mkv
